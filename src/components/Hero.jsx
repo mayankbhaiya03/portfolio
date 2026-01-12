@@ -146,7 +146,7 @@ const RoleTyping = () => {
     useEffect(() => {
         const timeout = setTimeout(() => {
             setIndex((prev) => (prev + 1) % roles.length);
-        }, 4500); // 👈 LONG PAUSE (4.5 seconds)
+        }, 4500); // LONG PAUSE (4.5 seconds)
 
         return () => clearTimeout(timeout);
     }, [index]);
